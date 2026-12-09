@@ -2,6 +2,7 @@
 
 A simple workflow containing some testing (i.e. to show the CI element).
 
+
 - json file included to specify the testing framework to be used.
 - test folder and unit tests added inside the 'website' folder
 - extra javascript added to end of 'script.js' to ensure tests work (jsdom is used here --> jest is simulating the browser DOM).
