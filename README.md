@@ -1,4 +1,4 @@
-# ADT_DevOps_1_CI_BasicTesting
+# ADT_DevOps_3_CI_BasicTesting
 
 A simple workflow containing some testing (i.e. to show the CI element).
 
